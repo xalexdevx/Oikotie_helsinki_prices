@@ -1,0 +1,9 @@
+First,
+You need to run second last script from oikotie.ipynb to receive the required appartments' ID keys. This code creates a list of these unique keys based on which we will web scrap the information
+
+Secondly, 
+Run the last script from oikotie.ipynb to get the data from those IDs. Since the web pages are in format: "https://asunnot.oikotie.fi/myytavat-asunnot/helsinki/23831858" we can just replace the last digits with different IDs to access the desired URL destination.
+
+Third, 
+Ones the data is retrived, it needs to be processed to gold level using sql and python. Lastly I will make visual analysis using either metabase or superset since I havent really tried them before. 
+# This part is still under development 
